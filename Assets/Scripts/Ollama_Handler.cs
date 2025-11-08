@@ -20,7 +20,7 @@ public class Ollama_Handler : MonoBehaviour
 
     public async Task ProcessTheConversation()
     {
-        IChatClient chatClient = new OllamaChatClient(new Uri("http://localhost:11434"),"tinyllama");
+        IChatClient chatClient = new OllamaChatClient(new Uri("http://localhost:11434"),"tacosGod");
         Debug.Log("Running...");
         var response = await chatClient.CompleteAsync(inputText.text);
         Debug.Log("Done");
